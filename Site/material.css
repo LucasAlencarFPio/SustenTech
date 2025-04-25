@@ -1,0 +1,35 @@
+a img{
+    width: 300px;
+ }
+
+ body{
+    background-color: #d8d9d8;
+    color:black
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 16px;
+    align-items: center;
+}
+
+nav a{
+    color: green;
+}
+
+.center{
+    text-align: center;
+}
+
+main{
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+
+p{
+    padding-left: 25px;
+    padding-right: 25px;
+}
