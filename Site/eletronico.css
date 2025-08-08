@@ -1,0 +1,46 @@
+body{
+    background-color: #d8d9d8;
+    color:black
+}
+
+ul {
+    padding-left: 25px;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 16px;
+}
+
+h1{
+font-size: 50px;
+text-align: center;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+    
+}
+
+a img{
+   width: 300px;
+   padding-right: 25px;
+}
+
+.center{
+    text-align: center;
+}
+
+nav a{
+    color: green;
+}
+
+main{
+    padding-left: 30px;
+    padding-right: 25px;
+}
+
+a{padding-left: 25px;}
+
+h1 { color: #297124 }
+h1 span:last-child { color: #214833 }
