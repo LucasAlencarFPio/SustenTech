@@ -1,0 +1,279 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Barra de navegação */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* logo à esquerda e links à direita */
+  align-items: center;
+  background-color: #d7d8d7; /* verde escuro */
+  padding: 10px 20px;
+}
+
+
+/* Logo */
+.logo img {
+  height: 50px; /* ajuste o tamanho da logo */
+}
+
+/* Lista de links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  position: relative; /* Necessário para posicionar o dropdown */
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  padding: 8px 12px;
+  transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.nav-links li a:hover {
+  background-color: #3d6e4f;
+  border-radius: 5px;
+}
+
+.nav-links li  ul{
+position:absolute;
+display:none;
+list-style: none;
+padding-top: 25px;
+top: 100%; /* Posiciona logo abaixo do item pai */
+left: 0;
+margin: 0;
+padding: 0;
+background-color: #d7d8d7;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* opcional: sombra para destaque */
+z-index: 1000; /* Garante que o dropdown fique sobre outros elementos */
+}
+
+.nav-links li:hover ul, .nav-links li.over ul{display:block;}
+
+.nav-links li ul li{
+display:block;
+background-color: #d7d8d7; 
+width: max-content;
+margin-top: 8px;
+}
+
+.banner {
+  background-color: #2e7d32; /* verde externo */
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.banner-content {
+  background-color: #fff;
+  border: 2px solid #8a2be2; /* roxo da borda */
+  padding: 80px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  max-width: 900px;
+}
+
+.banner-content h2 {
+  margin: 0;
+  font-size: 40px;
+  font-weight: bold;
+  color: #000;
+}
+
+.banner-content a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+}
+
+.reciclagem {
+  background: linear-gradient(90deg, #2e7d32, #1b5e20);
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.reciclagem h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.reciclagem h2 span {
+  font-weight: bold;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.carousel-window {
+  overflow: hidden;
+  width: 80%;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.card {
+  flex: 0 0 25%; /* 4 cards por vez */
+  box-sizing: border-box;
+  padding: 20px;
+  text-align: center;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.percent {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.ano {
+  font-size: 14px;
+}
+
+button.prev, button.next {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+button.prev:hover, button.next:hover {
+  color: #c8e6c9;
+}
+
+.materiais {
+  padding: 60px 20px;  /* espaço em relação ao carrossel de cima */
+  background: #f5f5f5;
+  text-align: center;
+}
+
+.materiais h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #2e7d32;
+}
+
+.carousel-materiais {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.carousel-window-m {
+  overflow: hidden;
+  width: 80%;
+}
+
+.carousel-track-m {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.card-m {
+  flex: 0 0 25%; /* 4 por vez */
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: center;
+  background: white;
+  margin: 5px;
+  border: 2px solid green;
+  border-radius: 10px;
+  text-decoration: none;
+  color: black;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-m:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.card-m img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-m p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+button.prev-m, button.next-m {
+  background: none;
+  border: none;
+  color: #2e7d32;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+button.prev-m:hover, button.next-m:hover {
+  color: #1b5e20;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: #388E3C; /* verde similar ao da imagem */
+  color: #000;
+  padding: 20px;
+  gap: 20px;
+}
+
+.footer-left, .footer-right {
+  flex: 1;
+}
+
+.footer-left .logo {
+  width: 80px; /* tamanho da logo */
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  margin-bottom: 10px;
+}
+
+.socials a img {
+  width: 40px; /* tamanho do ícone do Instagram */
+  margin-right: 5px;
+}
+
+.footer-right h3 {
+  margin-bottom: 10px;
+}
+
+.footer-right p {
+  margin: 5px 0;
+}
