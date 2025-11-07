@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guias - SustenTech</title>
+  <link rel="stylesheet" href="css/guias.css">
+  <link rel="icon" href="imgs/logo.png">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="imgs/logo.png" alt="Logo SustenTech">
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+        <li><a href="#">Materiais</a>
+          <ul>
+            <li><a href="papel.html">Papel</a></li>
+	          <li><a href="vidro.html">Vidro</a></li>
+	          <li><a href="plastico.html">Plástico</a></li>
+            <li><a href="eletronico.html">Eletrônico</a></li>
+            <li><a href="aluminio.html">Alumínio</a></li>
+            <li><a href="organico.html">Orgânico</a></li>
+          </ul>
+        </li>
+      <li><a href="guias.html">Guias</a></li>
+      <li><a href="aprenda.html">Aprenda</a></li>
+      <li><a href="faleconosco.html">Fale Conosco</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+    </ul>
+  </header>
+
+  <!-- Título -->
+  <section class="banner">
+    <h1>Guias de Reciclagem</h1>
+    <p>Aprenda passo a passo como garantir um futuro melhor com guias feitos pela equipe SustenTech</p>
+  </section>
+
+  <!-- Lista de guias -->
+  <section class="guias-container">
+    <!-- Cada guia -->
+    <div class="guia-card" data-guia="1">
+      <img src="imgs/guia.png" alt="Guia 1">
+      <h3>Como separar o lixo corretamente</h3>
+    </div>
+
+    <div class="guia-card" data-guia="2">
+      <img src="imgs/guia2.png" alt="Guia 2">
+      <h3>O que não vai para a reciclagem</h3>
+    </div>
+
+    <div class="guia-card" data-guia="3">
+      <img src="imgs/guia3.png" alt="Guia 3">
+      <h3>Descarte em EcoPontos</h3>
+    </div>
+
+        <div class="guia-card" data-guia="4">
+      <img src="imgs/guia4.png" alt="Guia 4">
+      <h3>Guia Simples Para Fazer uma Composteira</h3>
+    </div>
+
+    <!-- (Adicione mais conforme quiser) -->
+  </section>
+
+  <!-- Modal do guia -->
+  <div class="guia-modal" id="guiaModal">
+    <div class="guia-content">
+      <button class="close-btn" id="closeGuia">✕</button>
+      <h2 id="guiaTitulo"></h2>
+      <img id="guiaImagem" src="" alt="">
+      <div class="guia-texto" id="guiaTexto"></div>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="footer-left">
+      <p></p>
+      <div class="socials">
+        <a href="https://instagram.com" target="_blank"><img src="imgs/instagram.png" alt="Instagram"></a>
+      </div>
+    </div>
+
+    <div class="footer-right">
+      <h3>Contato</h3>
+      <p>sustentech.contatos@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="js/guias.js"></script>
+</body>
+</html>
